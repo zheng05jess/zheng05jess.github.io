@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+    <html lang="en">
+    <head> 
+        <meta charset="UTF-8">
+        <meta name="description" content=",Planner Pal Website that tracks homework assingments and lists events">
+        <meta name="keywords" content="HTML, CSS">
+        <meta name="author" content="Jessica Zheng | jzheng5">
+        <title>Planner Pal - form</title>
+        <link rel="stylesheet" href="CSS/Style.css">
+    </head>
+    <body class="form-page">
+        <header>
+            <h1>Request a Study Spot!</h1>
+            <nav>
+            <a href="index.html">Home</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="table.html">Table</a>
+            <a href="form.html">Form</a>
+            <a href="map.html">Map</a>
+            </nav>
+        </header>
+        <main>
+            <form action="#" method="post">
+            <!-- Name -->
+            <label for="name">Your Name (required):</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <!-- Email -->
+            <label for="email">Email Address (required):</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <!-- Study Spot Type (radio buttons) -->
+            <fieldset>
+                <legend>Preferred Study Spot Type:</legend>
+                <input type="radio" id="library" name="spotType" value="Library">
+                <label for="library">Library</label><br>
+
+                <input type="radio" id="cafe" name="spotType" value="Cafe">
+                <label for="cafe">Cafe</label><br>
+
+                <input type="radio" id="outdoor" name="spotType" value="Outdoor">
+                <label for="outdoor">Outdoor</label><br>
+            </fieldset><br>
+
+            <!-- Amenities -->
+            <fieldset>
+                <legend>Preferred Amenities:</legend>
+                <input type="checkbox" id="wifi" name="amenities" value="WiFi">
+                <label for="wifi">WiFi</label><br>
+
+                <input type="checkbox" id="quiet" name="amenities" value="Quiet Area">
+                <label for="quiet">Quiet Area</label><br>
+
+                <input type="checkbox" id="outlets" name="amenities" value="Outlets">
+                <label for="outlets">Power Outlets</label><br>
+
+                <input type="checkbox" id="snacks" name="amenities" value="Food & Drinks">
+                <label for="food&drinks">Food and Drinks Available</label><br>
+            </fieldset><br>
+
+            <!-- Group Size -->
+            <label for="groupSize">How many people in your study group?</label><br>
+            <input type="number" id="groupSize" name="groupSize" min="1" max="20"><br><br>
+
+            <!-- Location Preference -->
+            <label for="location">Choose a Location:</label><br>
+            <select id="location" name="location">
+                <option value="">--Please choose an option--</option>
+                <option value="on-campus">On-Campus</option>
+                <option value="off-campus">Off-Campus</option>
+                <option value="downtown">Downtown</option>
+            </select><br><br>
+
+            <!-- Additional Notes -->
+            <label for="notes">Additional Notes:</label><br>
+            <textarea id="notes" name="notes" rows="4" cols="40" placeholder="Write any special requests here..."></textarea><br><br>
+
+            <!-- Submit -->
+            <button type="submit">Submit Request</button>
+            </form>
+        </main>
+        <footer>
+            <h2>Contact</h2>
+            <p>
+            Have any questions about your planner?
+            Email me at <a href="mailto:jzheng5@andrew.cmu.edu">jzheng5@andrew.cmu.edu</a>
+            </p>
+            <p>&copy; 2025 Jessica Zheng's Planner Pal</p>
+        </footer>
+    </body>
+    </html>
